@@ -10,7 +10,7 @@ All charts in LineGuesser are built from data published by [**Our World in Data*
 
 > **Attribution:** Data by [Our World in Data](https://ourworldindata.org), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data has been processed by TasteCraftDev for use in LineGuesser (unit rescaling, country filtering, and selection of time ranges); any errors introduced by this processing are ours, not OWID's.
 
-Our World in Data compiles its datasets from primary providers including, among others: the **Energy Institute** (Statistical Review of World Energy), **Ember**, the **Global Carbon Project** (Global Carbon Budget), the **UN Food and Agriculture Organization** (FAOSTAT), the **UN World Population Prospects**, the **World Bank** (World Development Indicators), the **World Health Organization**, the **International Telecommunication Union**, and **SIPRI**. The exact source for each dataset is documented on its OWID page, linked below.
+Our World in Data compiles its datasets from primary providers including, among others: the **Energy Institute** (Statistical Review of World Energy), **Ember**, the **Global Carbon Project** (Global Carbon Budget), the **UN Food and Agriculture Organization** (FAOSTAT), the **UN World Population Prospects**, the **World Bank** (World Development Indicators), the **World Health Organization**, the **International Telecommunication Union**, **SIPRI**, the **UN Development Programme** (Human Development Report), **V-Dem**, and the **Inter-Parliamentary Union**. The exact source for each dataset is documented on its OWID page, linked below.
 
 Charts show historical data as of the snapshot used to generate the daily challenges and may not reflect the latest revisions published by OWID or the primary providers. Charts are provided for entertainment and general educational purposes and should not be relied on as a primary reference.
 
@@ -30,6 +30,16 @@ Charts show historical data as of the snapshot used to generate the daily challe
 | Hydropower Generation | [ourworldindata.org/grapher/hydropower-consumption](https://ourworldindata.org/grapher/hydropower-consumption) |
 | Share of Electricity from Renewables | [ourworldindata.org/grapher/share-electricity-renewables](https://ourworldindata.org/grapher/share-electricity-renewables) |
 | Energy Use per Person | [ourworldindata.org/grapher/per-capita-energy-use](https://ourworldindata.org/grapher/per-capita-energy-use) |
+| Primary Energy Consumption | [ourworldindata.org/grapher/primary-energy-cons](https://ourworldindata.org/grapher/primary-energy-cons) |
+| Fossil Fuel Energy Use | [ourworldindata.org/grapher/fossil-fuel-primary-energy](https://ourworldindata.org/grapher/fossil-fuel-primary-energy) |
+| Electricity Demand | [ourworldindata.org/grapher/electricity-demand](https://ourworldindata.org/grapher/electricity-demand) |
+| Installed Solar Capacity | [ourworldindata.org/grapher/installed-solar-pv-capacity](https://ourworldindata.org/grapher/installed-solar-pv-capacity) |
+| Share of Electricity from Fossil Fuels | [ourworldindata.org/grapher/share-electricity-fossil-fuels](https://ourworldindata.org/grapher/share-electricity-fossil-fuels) |
+| Share of Electricity from Nuclear | [ourworldindata.org/grapher/share-electricity-nuclear](https://ourworldindata.org/grapher/share-electricity-nuclear) |
+| Share of Electricity from Hydropower | [ourworldindata.org/grapher/share-electricity-hydro](https://ourworldindata.org/grapher/share-electricity-hydro) |
+| Share of Electricity from Wind | [ourworldindata.org/grapher/share-electricity-wind](https://ourworldindata.org/grapher/share-electricity-wind) |
+| Share of Electricity from Solar | [ourworldindata.org/grapher/share-electricity-solar](https://ourworldindata.org/grapher/share-electricity-solar) |
+| Carbon Intensity of Electricity | [ourworldindata.org/grapher/carbon-intensity-electricity](https://ourworldindata.org/grapher/carbon-intensity-electricity) |
 
 ### Environment
 
@@ -39,7 +49,6 @@ Charts show historical data as of the snapshot used to generate the daily challe
 | CO2 Emissions per Person | [ourworldindata.org/grapher/co-emissions-per-capita](https://ourworldindata.org/grapher/co-emissions-per-capita) |
 | Forest Area | [ourworldindata.org/grapher/forest-area-km](https://ourworldindata.org/grapher/forest-area-km) |
 | Agricultural Land | [ourworldindata.org/grapher/agricultural-land](https://ourworldindata.org/grapher/agricultural-land) |
-| Annual Deforestation | [ourworldindata.org/grapher/annual-deforestation](https://ourworldindata.org/grapher/annual-deforestation) |
 | Share of Energy from Renewables | [ourworldindata.org/grapher/renewable-share-energy](https://ourworldindata.org/grapher/renewable-share-energy) |
 
 ### Demography
@@ -53,6 +62,10 @@ Charts show historical data as of the snapshot used to generate the daily challe
 | Median Age | [ourworldindata.org/grapher/median-age](https://ourworldindata.org/grapher/median-age) |
 | Urban Population Share | [ourworldindata.org/grapher/share-of-population-urban](https://ourworldindata.org/grapher/share-of-population-urban) |
 | Birth Rate | [ourworldindata.org/grapher/crude-birth-rate](https://ourworldindata.org/grapher/crude-birth-rate) |
+| Female Life Expectancy | [ourworldindata.org/grapher/life-expectancy-of-women-vs-life-expectancy-of-men](https://ourworldindata.org/grapher/life-expectancy-of-women-vs-life-expectancy-of-men) |
+| Human Development Index | [ourworldindata.org/grapher/human-development-index](https://ourworldindata.org/grapher/human-development-index) |
+| Electoral Democracy Index | [ourworldindata.org/grapher/electoral-democracy-index](https://ourworldindata.org/grapher/electoral-democracy-index) |
+| Women in Parliament | [ourworldindata.org/grapher/share-of-women-in-parliament](https://ourworldindata.org/grapher/share-of-women-in-parliament) |
 
 ### Economy
 
@@ -65,16 +78,17 @@ Charts show historical data as of the snapshot used to generate the daily challe
 | Annual Working Hours per Worker | [ourworldindata.org/grapher/annual-working-hours-per-worker](https://ourworldindata.org/grapher/annual-working-hours-per-worker) |
 | International Tourist Arrivals | [ourworldindata.org/grapher/international-tourist-arrivals](https://ourworldindata.org/grapher/international-tourist-arrivals) |
 | Trade as Share of GDP | [ourworldindata.org/grapher/trade-as-share-of-gdp](https://ourworldindata.org/grapher/trade-as-share-of-gdp) |
+| Tax Revenue | [ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp](https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp) |
 
 ### Health
 
 | Chart in the game | Source dataset |
 |---|---|
-| Share of Adults Who Smoke | [ourworldindata.org/grapher/share-of-adults-who-smoke](https://ourworldindata.org/grapher/share-of-adults-who-smoke) |
 | Adult Obesity Rate | [ourworldindata.org/grapher/share-of-adults-defined-as-obese](https://ourworldindata.org/grapher/share-of-adults-defined-as-obese) |
-| Alcohol Consumption per Person | [ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol](https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol) |
-| Health Spending per Person | [ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita](https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita) |
-| Medical Doctors | [ourworldindata.org/grapher/physicians-per-1000-people](https://ourworldindata.org/grapher/physicians-per-1000-people) |
+| Hospital Beds | [ourworldindata.org/grapher/hospital-beds-per-1000-people](https://ourworldindata.org/grapher/hospital-beds-per-1000-people) |
+| Daily Calorie Supply per Person | [ourworldindata.org/grapher/daily-per-capita-caloric-supply](https://ourworldindata.org/grapher/daily-per-capita-caloric-supply) |
+| Meat Supply per Person | [ourworldindata.org/grapher/meat-supply-per-person](https://ourworldindata.org/grapher/meat-supply-per-person) |
+| Fish and Seafood Supply per Person | [ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita](https://ourworldindata.org/grapher/fish-and-seafood-consumption-per-capita) |
 
 ### Food & Agriculture
 
@@ -99,6 +113,14 @@ Charts show historical data as of the snapshot used to generate the daily challe
 | Wild Fish Catch | [ourworldindata.org/grapher/capture-fishery-production](https://ourworldindata.org/grapher/capture-fishery-production) |
 | Aquaculture Production | [ourworldindata.org/grapher/aquaculture-farmed-fish-production](https://ourworldindata.org/grapher/aquaculture-farmed-fish-production) |
 | Beer Consumption per Person | [ourworldindata.org/grapher/beer-consumption-per-person](https://ourworldindata.org/grapher/beer-consumption-per-person) |
+| Wheat Yield | [ourworldindata.org/grapher/wheat-yields](https://ourworldindata.org/grapher/wheat-yields) |
+| Rice Yield | [ourworldindata.org/grapher/rice-yields](https://ourworldindata.org/grapher/rice-yields) |
+| Corn Yield | [ourworldindata.org/grapher/maize-yields](https://ourworldindata.org/grapher/maize-yields) |
+| Potato Yield | [ourworldindata.org/grapher/potato-yields](https://ourworldindata.org/grapher/potato-yields) |
+| Banana Yield | [ourworldindata.org/grapher/banana-yields](https://ourworldindata.org/grapher/banana-yields) |
+| Tomato Yield | [ourworldindata.org/grapher/tomato-yields](https://ourworldindata.org/grapher/tomato-yields) |
+| Nitrogen Fertilizer Use | [ourworldindata.org/grapher/nitrogen-fertilizer-application-per-hectare-of-cropland](https://ourworldindata.org/grapher/nitrogen-fertilizer-application-per-hectare-of-cropland) |
+| Pesticide Use | [ourworldindata.org/grapher/pesticide-use-per-hectare-of-cropland](https://ourworldindata.org/grapher/pesticide-use-per-hectare-of-cropland) |
 
 ### Technology & Transport
 
@@ -106,7 +128,6 @@ Charts show historical data as of the snapshot used to generate the daily challe
 |---|---|
 | Share of Population Using the Internet | [ourworldindata.org/grapher/share-of-individuals-using-the-internet](https://ourworldindata.org/grapher/share-of-individuals-using-the-internet) |
 | Mobile Phone Subscriptions | [ourworldindata.org/grapher/mobile-cellular-subscriptions-per-100-people](https://ourworldindata.org/grapher/mobile-cellular-subscriptions-per-100-people) |
-| Fixed Broadband Subscriptions | [ourworldindata.org/grapher/fixed-broadband-subscriptions-per-100-people](https://ourworldindata.org/grapher/fixed-broadband-subscriptions-per-100-people) |
 | R&D Spending | [ourworldindata.org/grapher/research-spending-gdp](https://ourworldindata.org/grapher/research-spending-gdp) |
 | Air Passengers Carried | [ourworldindata.org/grapher/air-passengers-carried](https://ourworldindata.org/grapher/air-passengers-carried) |
 | Rail Passenger Travel | [ourworldindata.org/grapher/railways-passengers-carried-passenger-km](https://ourworldindata.org/grapher/railways-passengers-carried-passenger-km) |

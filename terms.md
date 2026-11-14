@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Terms of Use
 
-**Effective date: July 15, 2026**
+**Effective date: November 14, 2026**
 
 These Terms of Use ("Terms") govern your use of the LineGuesser mobile application (the "App"), developed and published by TasteCraftDev ("we", "us"). By downloading or using the App you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -22,13 +22,17 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to u
 
 You can play as a guest or sign in with Apple, Google, or an email address and password. You are responsible for keeping your sign-in credentials secure and for all activity under your account. Guest progress is tied to an anonymous identifier on your device and may be lost if the App is deleted before you sign in with an account.
 
+You can delete your account at any time from the **Account** tab in the App. Deletion is permanent: your statistics and the charts you unlocked by watching ads cannot be recovered. Your Full Access purchase is tied to your Apple Account and can still be restored. See the [Privacy Policy](../privacy/) for details.
+
 We may suspend or terminate accounts that abuse the service, attempt unauthorized access, or otherwise violate these Terms.
 
-## 4. Purchases
+## 4. Purchases and ads
 
-The App offers a one-time in-app purchase, **Full Access**, which unlocks the full archive of past charts and your complete answer history. Payment is processed by Apple through your Apple Account; we never receive your payment details. Purchases can be restored on other devices signed in with the same Apple Account. Refund requests are handled by Apple under the App Store's refund policy.
+The App offers a one-time in-app purchase, **Full Access**, which unlocks the full archive of past charts and your complete answer history. Payment is processed by Apple through your Apple Account; we never receive your payment details. Purchases are verified through our service provider RevenueCat and can be restored on other devices signed in with the same Apple Account. Refund requests are handled by Apple under the App Store's refund policy.
 
 Prices are shown in the App before purchase and may change; changes never affect purchases you have already made.
+
+Instead of buying Full Access, you can unlock past charts for free by choosing to watch rewarded video ads; each ad unlocks a batch of charts, as shown in the App. Ads are optional and are provided by Google AdMob; we do not control their content. Charts unlocked this way are saved to your account if you are signed in, and only on your device if you play as a guest, in which case they may be lost if the App is deleted. Ad availability depends on Google and may vary by region and over time, and we may change how many charts an ad unlocks; charts you have already unlocked stay unlocked.
 
 ## 5. Game content and data
 
