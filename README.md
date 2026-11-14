@@ -15,4 +15,4 @@ These URLs are referenced from the app (`LineGuesser/LegalLinks.swift` in the pr
 
 Pages are plain Markdown rendered by GitHub Pages (Jekyll, Primer theme, configured in `_config.yml`). Edit the `.md` files and push to `main`; Pages redeploys automatically in a minute or two. When you make a material change to Terms or Privacy, update the "Effective date" line at the top of the page.
 
-The dataset tables in `data-sources.md` list every chart that appears in the game: the `scripts/challenge_catalog.py` entries (with their sections) whose names occur in the main repo's `DataSources/*.json`. Regenerate them whenever the challenge data is rebuilt.
+`data-sources.md` deliberately has no per-chart list: it attributes Our World in Data as a whole and points readers to OWID's catalog, so adding or removing charts in the game never requires a change here. Revisit it only if data starts coming from a source other than OWID.

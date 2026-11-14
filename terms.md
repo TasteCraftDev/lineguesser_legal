@@ -8,7 +8,7 @@ permalink: /terms/
 
 **Effective date: November 14, 2026**
 
-These Terms of Use ("Terms") govern your use of the LineGuesser mobile application (the "App"), developed and published by TasteCraftDev ("we", "us"). By downloading or using the App you agree to these Terms. If you do not agree, please do not use the App.
+These Terms of Use ("Terms") govern your use of the LineGuesser mobile application (the "App"), developed and published by Iaroslav Romanov, an individual developer ("we", "us"). By downloading or using the App you agree to these Terms. If you do not agree, please do not use the App.
 
 ## 1. The App
 
@@ -44,7 +44,7 @@ You agree not to disrupt or interfere with the App or its backend services, atte
 
 ## 7. Intellectual property
 
-The App, including its design, code, name, and original content, is owned by TasteCraftDev or its licensors and is protected by applicable intellectual-property laws. Third-party data used in the App remains subject to its own licenses, as described on the [Data Sources](../data-sources/) page.
+The App, including its design, code, name, and original content, is owned by Iaroslav Romanov or the respective licensors and is protected by applicable intellectual-property laws. Third-party data used in the App remains subject to its own licenses, as described on the [Data Sources](../data-sources/) page.
 
 ## 8. Disclaimer of warranties
 
@@ -52,7 +52,7 @@ The App is provided **"as is" and "as available"**, without warranties of any ki
 
 ## 9. Limitation of liability
 
-To the maximum extent permitted by applicable law, TasteCraftDev shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data or profits, arising out of or related to your use of the App. Nothing in these Terms excludes liability that cannot be excluded under applicable law, and mandatory consumer-protection rights in your country of residence remain unaffected.
+To the maximum extent permitted by applicable law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data or profits, arising out of or related to your use of the App. Nothing in these Terms excludes liability that cannot be excluded under applicable law, and mandatory consumer-protection rights in your country of residence remain unaffected.
 
 ## 10. Termination
 

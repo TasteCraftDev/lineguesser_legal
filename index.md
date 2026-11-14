@@ -5,7 +5,7 @@ title: LineGuesser — Legal & Support
 
 # LineGuesser — Legal & Support
 
-LineGuesser is an iOS guessing game by TasteCraftDev: every day you get a real-world chart and try to guess which country it belongs to.
+LineGuesser is an iOS guessing game by Iaroslav Romanov: every day you get a real-world chart and try to guess which country it belongs to.
 
 - [Terms of Use](terms/)
 - [Privacy Policy](privacy/)

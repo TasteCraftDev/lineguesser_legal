@@ -8,7 +8,7 @@ permalink: /privacy/
 
 **Effective date: November 14, 2026**
 
-This Privacy Policy explains what data the LineGuesser iOS app (the "App") collects, how it is used, and what choices you have. The App is developed and operated by TasteCraftDev, which is responsible for the processing described here. Contact: [pengvinable@gmail.com](mailto:pengvinable@gmail.com).
+This Privacy Policy explains what data the LineGuesser iOS app (the "App") collects, how it is used, and what choices you have. The App is developed and operated by Iaroslav Romanov, an individual developer, who is the controller responsible for the processing described here. Contact: [pengvinable@gmail.com](mailto:pengvinable@gmail.com).
 
 **In short:** we store only what is needed to run the game, sync your progress, and honor your purchases. The App shows optional rewarded video ads from Google AdMob, which collect device and ad-interaction data on their own. We do not ask for permission to track you across apps, we use no analytics SDKs, and we never sell your data.
 
